@@ -14,6 +14,8 @@ from app.routers import empleadores
 from app.routers import vacantes
 from app.routers import registro_interes
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="ChambaHoy API",
     description="Backend del MVP de empleos urgentes ChambaHoy",
