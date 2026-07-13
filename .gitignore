@@ -6,14 +6,17 @@ __pycache__/
 .Python
 env/
 venv/
-.env
-.env.*
 
 # Archivos específicos de tu proyecto
 tipos_de_contratos.txt
 
 # Carpetas que no van
 public/
-.vscode/
 .idea/
 .DS_Store
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
